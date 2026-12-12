@@ -1,52 +1,41 @@
 ---
 name: bangla-evidence-documentary
-description: Create, script, and render slow-paced, evidence-first Bangla documentary videos inspired by Dhruv Rathee's storytelling and visual proof style using HyperFrames without random stock footage. Use whenever the user asks to write a Bangla documentary script, plan documentary visuals, design HyperFrames scenes, or build a long-form history, finance, science, or mystery video.
+description: Create, script, and render slow-paced Bangla documentary videos (history, finance, science, mystery) using 2D stick-figure and minimalist dark 2D scene animation (Beanie Survives visual style) with real documentary storytelling, exact JSON-synced Bengali captions, and low-RAM Android HyperFrames rendering. Use whenever the user asks to write a Bangla documentary script, design 2D animated documentary scenes, or render a documentary video without stock footage.
 ---
 # Bangla Evidence Documentary
 
-A production workflow for scripting, designing, and rendering slow-paced, high-retention Bangla documentary videos in HyperFrames. Replaces generic stock footage with primary visual proof, custom HTML/CSS evidence cards, and deliberate storytelling pacing.
+A production workflow for creating slow-paced, real-world Bangla documentaries (history, business scandals, science, true mysteries) using 2D stick-figure and minimalist dark 2D scene animation instead of stock footage or static black slides.
 
 ## When to Use
 
-- Writing a Bangla documentary script (short 1-minute demo or long-form 5 to 25+ minute video) on history, finance, science, aviation, or mystery topics.
-- Building HyperFrames compositions (`1920x1080`, `16:9`) without random stock video clips.
-- Syncing ElevenLabs Bengali voiceovers with `Hind Siliguri` captions, CC0 background music, and varied transition SFX.
+- Scripting a Bangla documentary (short demo or long-form 5 to 25+ minute video) on real historical, financial, or mystery topics.
+- Building full-screen 2D stick-figure and minimalist SVG/HTML animated scenes in HyperFrames (`1920x1080`, `16:9`) without random stock video.
+- Syncing ElevenLabs Bengali voiceovers with a companion `.json` timestamp file and rendering reliably on low-RAM Android devices.
 
-## 1. Script and Pacing Rules (Dhruv Rathee Formula)
+## 1. Real Documentary Script and Pacing
 
-- **Cold Open (0:00 to 0:25):** Start directly in the middle of the climax, shocking contradiction, or crisis. Never open with greetings or "Today we will learn about..." intros.
-- **Rewind Transition:** Follow the hook with a sharp question ("Kintu kibhabe?" / "Asol ghotona ki?") and rewind to the origin of the story.
-- **Breathing Room (No Rushing):** Keep narration calm and unhurried. Insert intentional pauses (`...` or paragraph breaks) in the voiceover script after heavy facts so viewers can absorb the context.
-- **Mental Anchors:** Translate huge numbers or complex technical failures into everyday comparisons (e.g., time scales or familiar objects) rather than leaving raw numbers unexplained.
-- **Chapter Beats and Mid-Video Twist:** Introduce a clear narrative shift every 2 to 3 minutes (or every scene beat in shorter demos), and challenge the obvious assumption around the 65-75% mark before revealing the deeper truth.
+- **Real Facts Only:** Tell real-world documentary stories (never fictional zombie or fantasy plots).
+- **Cold Open (0:00 to 0:25):** Start in the middle of the climax, crisis, or contradiction. Skip greetings or channel intros.
+- **Rewind and Deliberate Pacing:** Follow the hook with a sharp question ("Kintu kibhabe?" or "Asol ghotona ki?"), rewind to the origin, and insert pauses (`...` or line breaks) after heavy facts so the narration never feels rushed.
+- **Mental Anchors:** Translate huge numbers or technical mechanics into everyday analogies rather than leaving raw statistics unexplained.
+- **Chapter Beats and Twist:** Shift narrative beats every 2 to 3 minutes, and challenge the obvious assumption around the 65-75% mark before revealing the deeper truth.
 
-## 2. Evidence-First Visual Rules (No Random Stock)
+## 2. 2D Stick-Figure Visual Style (No Stock Footage, No Empty Black Slides)
 
-Never auto-fill scenes with generic or off-brand stock videos. Build every scene from verifiable visual layers:
+- **Full-Screen 2D Animated Scenes:** Build atmospheric, dark minimalist 2D vector (SVG/CSS) environments (offices, boardrooms, streets, cutaway buildings, trading floors, cars, maps) with expressive 2D stick-figure or silhouette characters acting out the documentary events.
+- **Keep Scenes Moving:** Change camera framing, pan/zoom, or character poses every 3 to 5 seconds so frames feel alive like a 2D animated film rather than a static presentation.
+- **Evidence Overlays Inside Scenes:** Place dated newspaper clippings, highlighted document excerpts, or compact charts inside the 2D scene only when proving a specific fact. Never leave an entire scene as a plain black background with PowerPoint boxes.
+- **Typography:** Use `Bebas Neue` and `Inter` for clean dates, chapter titles, and numeric callouts, with generous top/side padding so headers never clip at screen edges.
 
-- **Subject-Accurate Primary Photos (Public Domain / CC0):** Source real historical or exact-match photos (e.g., Wikimedia Commons) and apply slow, subtle Ken Burns zoom/pan motion. Verify the subject matches the script (never substitute a different car model, city, or era).
-- **Newspaper Cutting Cards:** Create crisp HTML/CSS newspaper clipping overlays with publication mastheads, dates, headlines, and key sentences highlighted in yellow.
-- **Document and Report Highlights:** Render court judgments, financial filings, or official memos as clean dark-mode or paper cards with animated yellow marker highlights on the exact quoted line.
-- **Maps and Timelines:** Use clean SVG/HTML route maps, location pins, and chronological timeline bars to anchor where and when events happen.
-- **Animated Data and Number Callouts:** Display large, high-contrast numbers, percentages, and animated bar or line charts whenever financial figures, dates, or statistics are spoken.
+## 3. Exact Audio and JSON Caption Sync
 
-## 3. HyperFrames Typography and Captions
+- **JSON-Driven Bengali Captions:** Always read word or line `start` and `end` timestamps directly from the companion `.json` file (e.g., in `/sdcard/dc_asseste/`). Never guess or paraphrase spoken words.
+- **Caption Styling:** Bundle `Hind Siliguri` locally (zero missing Bengali glyphs) and render a single bottom caption line synced verbatim to the audio, highlighting key terms and numbers in gold or teal.
+- **Audible Dark Audio Mix:** Keep ElevenLabs VO at `~ -14 LUFS`. Mix 100% CC0 human-composed dark documentary BGM at `-12 dB` relative (audible on phone speakers, never buried at `-18 dB` and never synthesized FFmpeg tones).
+- **Ambience and SFX:** Layer subtle scene ambience (rain, ticking clock, office hum, paper rustle) with varied soft transition SFX.
 
-- **Canvas:** `1920x1080` (`16:9`), 30fps, clean dark cinematic aesthetic with subtle vignette.
-- **English / Numeric Display Titles:** Use `Bebas Neue` and `Inter` for bold dates, chapter headers, and chart labels.
-- **Bengali Captions:** Use `Hind Siliguri` bundled locally (verify zero missing Bengali glyphs). Render as a clean single line at the bottom, synced word-for-word to the actual spoken voiceover audio, highlighting key terms and numbers in gold or teal.
+## 4. Android Low-RAM HyperFrames Render Rules
 
-## 4. Audio and Copyright Safety (100% CC0)
-
-- **Voiceover:** Use the user's ElevenLabs Bengali voiceover (`~ -14 LUFS`) as the master timing reference. Match scene durations and transitions strictly to the voiceover timestamps.
-- **Background Music:** Use only 100% copyright-free (CC0), human-composed dark documentary tracks mixed softly underneath (`~ -18 dB` relative, with smooth fade-in/fade-out). Never use harsh synthesized FFmpeg tones.
-- **Per-Transition SFX:** Pair scene changes and data reveals with varied, subtle sound effects (soft sub-bass drop, airy whoosh, data/ticker clicks, muted impact) rather than repeating one loud effect.
-
-## 5. Pre-Render Verification Checklist
-
-Before finalizing any render, verify:
-
-1. **Visual Accuracy:** Every photo and card matches the exact entity, year, and claim in the script.
-2. **Caption Sync:** On-screen Bengali captions match the spoken ElevenLabs audio verbatim with no overlapping lines or missing glyphs.
-3. **Pacing Check:** No rushed transitions; at least 0.5 seconds of breathing room around major scene shifts.
-4. **Copyright Check:** Every external image and audio track is verified CC0 / Public Domain or custom-generated in HTML/CSS/SVG.
+- **Sandbox and Permissions:** Set `HYPERFRAMES_CHROME_SANDBOX=0` with software-GL, and apply `chmod go-w` on the app files directory if HyperFrames cache-guard blocks startup.
+- **8-Second Segmented Rendering:** Never render 30+ second timelines in a single Chrome pass on 3 to 4 GB RAM phones (it silently OOMs around 45%). Render in **8-second segments** (`0-8`, `8-16`, etc.) inside **blocking shell calls** (never detached `setsid` across turns, which gets killed on new messages).
+- **Concat and Export:** Join segments cleanly with `ffmpeg concat` and copy the final `.mp4` directly to `/sdcard/Download/`.
