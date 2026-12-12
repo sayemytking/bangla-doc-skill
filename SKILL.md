@@ -14,15 +14,16 @@ A production workflow for creating slow-paced, real-world Bangla documentaries (
 
 ## 1. Real Documentary Script and Pacing
 
-- **Real Facts Only:** Tell real-world documentary stories (never fictional zombie or fantasy plots).
+- **Real Facts Only:** Tell real-world documentary stories (never fictional zombie or fantasy plots) and verify every on-screen number, date, and market-cap figure against real historical facts.
 - **Cold Open (0:00 to 0:25):** Start in the middle of the climax, crisis, or contradiction. Skip greetings or channel intros.
 - **Rewind and Deliberate Pacing:** Follow the hook with a sharp question ("Kintu kibhabe?" or "Asol ghotona ki?"), rewind to the origin, and insert pauses (`...` or line breaks) after heavy facts so the narration never feels rushed.
 - **Mental Anchors:** Translate huge numbers or technical mechanics into everyday analogies rather than leaving raw statistics unexplained.
 - **Chapter Beats and Twist:** Shift narrative beats every 2 to 3 minutes, and challenge the obvious assumption around the 65-75% mark before revealing the deeper truth.
 
-## 2. 2D Stick-Figure Visual Style (No Stock Footage, No Empty Black Slides)
+## 2. 2D Stick-Figure Visual Style, Lighting, and Clarity
 
 - **Full-Screen 2D Animated Scenes:** Build atmospheric, dark minimalist 2D vector (SVG/CSS) environments (offices, boardrooms, streets, cutaway buildings, trading floors, cars, maps) with expressive 2D stick-figure or silhouette characters acting out the documentary events.
+- **Lighting and Contrast (Never Pitch-Black):** Never use pure pitch-black `#000000` backgrounds that swallow details on low-brightness phone screens. Use deep midnight-slate tones (`#101520` to `#182030`), add soft radial spotlights behind focal subjects, and give every stick figure, vehicle, and prop crisp `1.5px-2.5px` light or gold rim-outlines so every detail reads clearly.
 - **Keep Scenes Moving:** Change camera framing, pan/zoom, or character poses every 3 to 5 seconds so frames feel alive like a 2D animated film rather than a static presentation.
 - **Evidence Overlays Inside Scenes:** Place dated newspaper clippings, highlighted document excerpts, or compact charts inside the 2D scene only when proving a specific fact. Never leave an entire scene as a plain black background with PowerPoint boxes.
 - **Typography:** Use `Bebas Neue` and `Inter` for clean dates, chapter titles, and numeric callouts, with generous top/side padding so headers never clip at screen edges.
